@@ -1,0 +1,109 @@
+.skeleton-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  height: 100%;
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeleton-content {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.skeleton-text {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+  height: 16px;
+}
+
+.skeleton-text-small {
+  width: 40%;
+  height: 12px;
+}
+
+.skeleton-text-medium {
+  width: 80%;
+  height: 18px;
+}
+
+.skeleton-text-large {
+  width: 100%;
+  height: 14px;
+}
+
+.skeleton-text-price {
+  width: 60px;
+  height: 24px;
+}
+
+.skeleton-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #ecf0f1;
+}
+
+.skeleton-button {
+  width: 120px;
+  height: 38px;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.dark-mode .skeleton-card {
+  background: #34495e;
+}
+
+.dark-mode .skeleton-image,
+.dark-mode .skeleton-text,
+.dark-mode .skeleton-button {
+  background: linear-gradient(
+    90deg,
+    #2c3e50 25%,
+    #34495e 50%,
+    #2c3e50 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
